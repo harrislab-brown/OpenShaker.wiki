@@ -8,7 +8,7 @@ Parts for this section:
 * [8] Corner Bracket
 * [16] T-Slotted Extrusion Bolts
 * [16] T-Slotted Extrusion Nuts
--------------------------------------
+--
 * [4] PLA Extrusion Feet
 * [4] PLA Extrusion Feet Attachments 
 * [4] M4 25mm Round Head Bolt 
@@ -28,6 +28,16 @@ Instruction:
 [Image]
 
 ## Base Shaker Shelf
+Tools for this section:
+* 3/20” Allen wrench 
 
+Parts for this section:
+* [4] 190mm T-Slot 2020 Aluminum Extrusion
+* [4] 2020 L Corner Bracket
+* [4] Corner Brackets
+* [28] T-Slotted Extrusion Bolts
+* [28] T-Slotted Extrusion Nuts
+--
+[4] Custom PLA Corner Brackets 
 ## Flexure Housing Shelf
 
