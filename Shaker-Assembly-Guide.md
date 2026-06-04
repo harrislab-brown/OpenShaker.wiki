@@ -16,7 +16,8 @@ Parts for this section:
 
 Instruction:
 1. Separately put together the 4 190mm extrusion pieces with the corner brackets loosely connected with the hardware.
-[Image]
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/4180fda0-c320-4d79-a39c-fd878c32d4b0" />
+
 
 2. Slide the 4 legs into place, and tighten enough so that everything remain as one piece.
 [Image]
