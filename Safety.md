@@ -17,6 +17,6 @@ The electronics stack consists of sensitive, open-board components that are not 
 
 Calibration & Input Limits Reference
 
-<img width="1546" height="800" alt="image" src="https://github.com/user-attachments/assets/1991a9ab-dc54-4f3f-accf-1cbe6b938c90" />
+![alt](https://github.com/user-attachments/assets/1991a9ab-dc54-4f3f-accf-1cbe6b938c90)
 
 Figure Safety Caption: This system calibration plot demonstrates that (for the empty PLA bath) a target acceleration of 1.0G is achieved at a low input amplitude range between 0.005 and 0.040. Operating the shaker at any input amplitudes higher than this calibrated range poses severe safety risks and can cause immediate mechanical damage to the 3D printed components and structural linkages. Lowering the volume on the amplifier is an option to adjust the input range. Limited testing was done across amplitude ranges. Bath [Z] Amplitudes up to 4.0G were tolerated during testing. However, depending on the total bath mass and runtime, operating at these elevated levels significantly increases the likelihood that hardware parts may loosen or experience shorter part life.
