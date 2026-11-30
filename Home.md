@@ -1,3 +1,5 @@
-Welcome to the OpenShaker wiki!
+### Welcome to the OpenShaker wiki!
 
-![alt](https://github.com/user-attachments/assets/7f919fe4-374f-42e0-b600-63f82a08b39d)
+<img src="https://github.com/user-attachments/assets/ee6014ec-357c-46f4-a1d6-caf532bf2662" alt="alt" width="800">
+
+
